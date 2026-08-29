@@ -228,6 +228,12 @@ LANGUAGE ~Simplified Chinese(by Lzw104522773)~
          ~c#brage/tra/schinese/game.tra~
          ~c#brage/tra/schinese/journal.tra~
 
+LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~
+         ~polish~   
+         ~c#brage/tra/polish/setup.tra~
+         ~c#brage/tra/polish/game.tra~
+         ~c#brage/tra/polish/journal.tra~
+
 
 BEGIN @9000 /* ~Brage's Redemption - Brage Joinable NPC for Baldur's Gate Saga~ */
 DESIGNATED 0
