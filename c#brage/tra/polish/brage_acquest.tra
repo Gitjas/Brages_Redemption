@@ -1,0 +1,32 @@
+////////////////////////////////////////////////////////////
+// ASCALON'S QUESTPACK: WÊ¯E ABATHORA
+////////////////////////////////////////////////////////////
+
+@0 = ~Brage, nasz dawny dowódca! Ma³o brakowa³o, a wzi¹³bym ciê za intruza.~
+@1 = ~W kopalniach znów dzieje siê Ÿle? <CHARNAME>, pomó¿my miastu. Nie mo¿emy pozwoliæ, by to miejsce ponownie sta³o siê lêgowiskiem z³a!~
+@2 = ~Rozpoznajê te¿ osobê, która ci towarzyszy.~
+@3 = ~Proszê, <CHARNAME>. Stra¿ wci¹¿ nie podnios³a siê po starciach z bandytami. Nie odwracajmy siê od problemów Nashkel – to miasto potrzebuje pomocy.~
+@4 = ~Brage, dziêkujemy ci za twoje niez³omne oddanie. Choæ miasto odwróci³o siê od ciebie w godzinie twej rozpaczy, ty wci¹¿ czuwasz nad naszym bezpieczeñstwem. Mo¿emy ci za to tylko dziêkowaæ.~
+@5 = ~Dziêkujê, Emersonie. Doceniam te s³owa. Bezpieczeñstwo Nashkel wci¹¿ jest dla mnie spraw¹ najwy¿szej wagi.~
+@6 = ~Oto jesteœmy, gotowi raz jeszcze uwolniæ kopalnie od plagi z³a. Dziêkujê, ¿e wspierasz mnie w tej sprawie.~
+@7 = ~Zwyciê¿yliœmy. Po raz kolejny uwalniasz kopalnie Nashkel od najeŸdŸców. <CHARNAME>! Dziêkujê za podjêcie siê tego zadania. Œwiadomoœæ, ¿e miasto jest bezpieczne, wiele dla mnie znaczy – cieszê siê, ¿e mog³em przy³o¿yæ do tego rêkê.~
+@8 = ~Witaj, Emersonie.~
+@9 = ~Dosz³y nas s³uchy o niepokojach w kopalniach. Czy to prawda?~
+@10 = ~Niestety, dobrze s³yszeliœcie.~
+
+// W¥TEK AARONA I MARINY
+@11 = ~Biedny Antek Krynica. Straciæ ukochan¹ w dniu, w którym zamierza³ prosiæ j¹ o rêkê... *wzdycha* Dlaczego m³odoœæ jest tak lekkomyœlna? Piknik bez ¿adnej ochrony... Ale niech pierwszy rzuci kamieniem... ich cierpienie jest a¿ nadto prawdziwe.~
+@12 = ~Rzeczywiœcie, nie tobie ich teraz oceniaæ.~
+@13 = ~Rozumiem to uczucie. Wynika z bezsilnoœci i ¿alu, ¿e nie mo¿na ju¿ odmieniæ ich losu.~
+@14 = ~Biedna Maryna – zginê³a w dniu, w którym jej ukochany chcia³ siê oœwiadczyæ.~
+@15 = ~Masz racjê. Piknikowanie w tych niespokojnych czasach by³o, delikatnie mówi¹c, marnym pomys³em.~
+@16 = ~Antek udowodni³, ¿e nie potrafi chroniæ Maryny. Prêdzej czy póŸniej i tak by to wysz³o na jaw, wiêc mo¿e lepiej, ¿e sta³o siê to szybko.~
+@17 = ~Wspomnienia same wróci³y... Myœla³em o tym, jak oœwiadcza³em siê ¿onie. To by³ piêkny, s³oneczny dzieñ. Byliœmy na polanie, zupe³nie jak ta para. Wtedy wydawa³o siê to takie bezpieczne... A mo¿e byliœmy tak samo lekkomyœlni, tylko mieliœmy wiêcej szczêœcia?~
+@18 = ~Mia³bym ochotê skarciæ ciê za ten bezduszny komentarz, lecz widzê w nim ziarno prawdy. *wzdycha* Nie chcia³bym jednak straciæ ani chwili z czasu, który by³ mi dany z Betty...~
+@19 = ~...A to, ¿e jej rodzice stracili j¹ w taki sposób... masz racjê, to straszna tragedia.~
+@20 = ~Choæ nie zna³em Kryniców, to z myœl¹ o dobru miasta cieszê siê, ¿e sprowadziliœmy tego ch³opca bezpiecznie do domu. Przynajmniej on ocala³...~
+@21 = ~To zapewne by³ ¿art, choæ w bardzo z³ym guœcie. Nie dopuszczê do niczego takiego, dopóki tu jestem i znajdujemy siê w granicach miasta. Przyjmij nagrodê i ruszajmy.~
+@22 = ~<CHARNAME>! Czy to naprawdê by³o konieczne?~
+@23 = ~J-jestem pewien, ¿e wrócimy, gdy tylko oczyœcimy teren. Wytrzymajcie jeszcze chwilê.~
+@24 = ~Tak strasznie mi przykro z powodu waszej straty. Brak mi s³ów, by opisaæ taki dramat...~
+@25 = ~Teraz, gdy ruda jest ju¿ wolna od ska¿enia, wydobycie sta³o siê wa¿niejsze ni¿ kiedykolwiek.~

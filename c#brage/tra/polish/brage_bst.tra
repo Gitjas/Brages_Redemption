@@ -1,0 +1,42 @@
+////////////////////////////////////////////////////////////
+// BANER DRU¯YNOWY: BRAGE I IMOEN – DZIECI, RODZINA, NOSTALGIA
+// Trigger: obserwacja dzieci / rozmowa w tle
+////////////////////////////////////////////////////////////
+
+@0 = ~*wzdycha* Widok tych ciekawskich dzieci, zasypuj¹cych wszystkich pytaniami, œciska mi serce... Jak bardzo chcia³bym mieæ przy sobie moje dziewczynki i opowiedzieæ im legendê o duchu ze studni...~
+@1 = ~I tak byœ tego nie zrobi³!~
+@2 = ~Imoen! Co ty opowiadasz – owszem, bra³em nadgodziny, ale zabiera³em dziewczynki na wycieczki... Choæ pewnie rzadziej, ni¿ bym chcia³.~
+@3 = ~To s¹ WROTA BALDURA! Ty jesteœ z AMN! Przecie¿ nie zabra³byœ córek do Wie¿y Baldurana na popo³udniow¹ przechadzkê.~
+@4 = ~Ach... chodzi³o ci o to, ¿e nie zabra³bym ich TUTAJ przez napiêcia polityczne – zw³aszcza jako dowódca amnijskiej stra¿y. Wybacz, Imoen. Myœla³em, ¿e masz na myœli...~
+@5 = ~¯e jesteœ starym zrzêd¹, który zawsze stawia³ obowi¹zek ponad rodzinê i oczekiwa³, ¿e sami sobie poradz¹, a na twój widok zawsze bêd¹ szczêœliwi?~
+@6 = ~...W³aœnie. Teraz, gdy to mówisz na g³os, brzmi to mniej obraŸliwie, ni¿ sobie wyobra¿a³em. To po prostu gorzka prawda. *wzdycha*~
+@7 = ~Có¿... moich dziewczynek ju¿ nie zobaczê, ale mogê zadbaæ o to, by inne dzieci dorasta³y bez strachu i przemocy.~
+@8 = ~Dowiadujê siê o tym TERAZ?! Có¿... lepiej póŸno ni¿ wcale.~
+
+////////////////////////////////////////////////////////////
+// ANALIZA PRZEKLÊTEGO MIECZA – EKSPERT MAGII (MASTER SHIZELL)
+// Trigger: konsultacja artefaktu
+////////////////////////////////////////////////////////////
+
+@9 = ~Któ¿ stworzy³ tak potê¿ny miecz i na³o¿y³ na niego kl¹twê... I to kl¹twê tak osobliw¹. Musia³ staæ za tym jakiœ zamiar. Tak precyzyjna kl¹twa nie powstaje przypadkiem po nieudanym zaklêciu.~
+@10 = ~Chcesz powiedzieæ, ¿e miecz móg³ zostaæ przeklêty celowo – by zwieœæ kogoœ zupe³nie nieœwiadomego?~
+@11 = ~Tak, s³yszeliœmy ju¿ przypuszczenia, ¿e kl¹twa mia³a celowo oszukaæ nieœwiadomego w³aœciciela.~
+@12 = ~Mo¿liwe, ¿e kl¹twê dopracowano z premedytacj¹. Niewykluczone te¿, ¿e wczeœniej by³o to jedynie nieudane zaklinanie, na które na³o¿ono obecny urok. Takie przypadki wcale nie s¹ rzadkie – zdarzaj¹ siê czêœciej, ni¿ zaklinacze chcieliby przyznaæ. Zwykle takie ostrze zostaje zniszczone albo naprawione. Byæ mo¿e nie przetopiono go od razu, bo kl¹twa tak dobrze siê maskuje, albo oszczêdzono go z zamiarem przekszta³cenia przekleñstwa w u¿yteczne zaklêcie, zwa¿ywszy na moc tego orê¿a.~
+@13 = ~Mo¿e oszczêdzono go po to, by szerzy³ z³o. Dziêkujê za twoje spostrze¿enia, mistrzu Shizellu.~
+
+////////////////////////////////////////////////////////////
+// PRÓBA POZBYCIA SIÊ MIECZA – PASER / PRZEMYTNIK (HOLGER)
+// Trigger: próba sprzeda¿y lub pozbycia siê artefaktu
+////////////////////////////////////////////////////////////
+
+@14 = ~Zgrabne ostrze, mówisz... ale przeklête?~
+@15 = ~Nie, nigdy wczeœniej go nie widzia³em. By³ ktoœ, kto zaopatrywa³ nas w przeklête przedmioty, ale marnie skoñczy³.~
+@16 = ~Hmmm, wci¹¿ móg³bym znaleŸæ ci kupca, jeœli jesteœ zainteresowany.~ ~Hmmm, wci¹¿ móg³bym znaleŸæ ci kupca, jeœli jesteœ zainteresowana.~
+@17 = ~Przeklête przedmioty rzadko schodz¹. Popyt jest niewielki.~
+@18 = ~Ostatni raz sprzedaliœmy coœ takiego ponad rok temu... nie licz¹c przeklêtej obro¿y kontroli, któr¹ zdobyliœmy dla pewnego szlachcica – do bardzo prywatnego i bardzo nielegalnego...~
+@19 = ~OszczêdŸ nam tych obrzydliwych szczegó³ów!~
+@20 = ~...projektu hodowli chochlików.~
+@21 = ~Jeœli nie chcecie, ¿ebym to sprzeda³, nic nie mogê poradziæ.~
+@22 = ~Nie. Nie sprzedamy go.~
+@23 = ~Twoja rubasznoœæ mnie odrzuca, ale czego innego mog³em siê spodziewaæ po przemytniku.~
+@24 = ~Mimo wszystko dziêkujê za poœwiêcony czas.~

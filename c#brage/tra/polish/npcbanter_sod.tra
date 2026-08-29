@@ -1,0 +1,29 @@
+////////////////////////////////////////////////////////////
+// BANTER SOD: BRAGE I CORWIN – TRAGEDIA RODZINNA I WOJSKO
+////////////////////////////////////////////////////////////
+
+@0 = ~Corwin, widok ciebie z córk¹ bardzo mnie poruszy³.~
+@1 = ~Rozumiem, ¿e ojciec nie jest ju¿ z wami?~
+@2 = ~Tak, mo¿na tak powiedzieæ. ¯yje – jeœli o to pytasz.~
+@3 = ~Zawsze trudno pogodziæ obowi¹zki z czasem, którego potrzebuj¹ dzieci. Tak szybko dorastaj¹... Gdy zadania trzyma³y mnie z dala zbyt d³ugo, mia³em wra¿enie, ¿e wracam do zupe³nie innych dzieci.~
+@4 = ~Ty te¿ jesteœ ojcem? Ile lat maj¹ twoje dzieci?~
+@5 = ~Ja... BY£EM ojcem, Corwin.~
+@6 = ~Nie mia³am pojêcia, Brage. Bardzo mi przykro.~
+@7 = ~Zapewne zmienisz zdanie, gdy poznasz ca³¹ historiê. Jestem pewien, ¿e i tutaj o niej us³yszysz. Dziêkujê jednak za wspó³czucie – jak ka¿dy rodzic, noszê ¿a³obê.~
+@8 = ~Naprawdê nie wiedzia³am. Gdy pad³eœ ofiar¹ przeklêtego miecza, by³ to czas wielkich napiêæ – zarówno dla Wrót Baldura, jak i P³omiennej Piêœci. Dociera³y do nas wieœci o k³opotach w garnizonie Nashkel i o dowódcy, który... wpad³ w sza³. Szczerze mówi¹c, nie zapamiêta³am nazwiska, a wtedy z³e nowiny o si³ach Amn bywa³y dla nas dobr¹ wiadomoœci¹. Naprawdê mi przykro.~
+@9 = ~Nie musisz przepraszaæ. Rozumiem.~
+@10 = ~Jak ty... jak w ogóle PRÓBUJESZ sobie z tym poradziæ? Wybacz – nie powinnam rozdrapywaæ ran, ale sama myœl... o przypadkowym zabiciu w³asnego dziecka... nie potrafiê sobie wyobraziæ, co musisz czuæ.~
+@11 = ~Ja... radzê sobie, jak potrafiê. Zginê³y z mojej rêki, Corwin. Moja ¿a³oba œciera siê z poczuciem, ¿e nie mam PRAWA za nimi têskniæ...~
+@12 = ~To bzdura. Masz PE£NE prawo za nimi têskniæ! To, co zrobiono ci tym mieczem, by³o ra¿¹c¹ niesprawiedliwoœci¹.~
+@13 = ~Dziêkujê, pani kapitan.~
+@14 = ~Brage, jak mo¿esz zachowywaæ taki spokój? Ja bym krzycza³a, lamentowa³a i przeklina³a bogów!~
+@15 = ~Tak te¿ robi³em, Corwin. <CHARNAME> musia³ to znosiæ, kiedy byliœmy na Wybrze¿u Mieczy. To, kim jestem teraz, jest wynikiem d³ugiej ¿a³oby – a ona wcale jeszcze siê nie skoñczy³a.~ ~Tak te¿ robi³em, Corwin. <CHARNAME> musia³a to znosiæ, kiedy byliœmy na Wybrze¿u Mieczy. To, kim jestem teraz, jest wynikiem d³ugiej ¿a³oby – a ona wcale jeszcze siê nie skoñczy³a.~
+@16 = ~Pewnie nigdy siê nie skoñczy. Sama myœl o utracie Romy z jakiegoœ „zwyczajnego” powodu jest nie do zniesienia. A co dopiero... z mojej w³asnej rêki, na bogów... Wybacz – nie powinnam o tym wci¹¿ wspominaæ.~
+@17 = ~Nie przejmuj siê. To dla mnie nic nowego. To po prostu uczucia, z którymi i tak muszê siê mierzyæ.~
+@18 = ~Ja pewnie wst¹pi³abym na œcie¿kê zemsty. Ka¿dy, kto mia³ z tym mieczem cokolwiek wspólnego, zap³aci³by krwi¹.~
+@19 = ~Ci, którzy go podmienili, ju¿ nie ¿yj¹. Doskonale rozumiem, co czujesz.~
+@20 = ~A ci, którzy go wytworzyli i dostarczyli?~
+@21 = ~Pracujê nad ich odnalezieniem.~
+@22 = ~Gdybyœ potrzebowa³ pomocy – czy to kontaktów do p³atnerzy pracuj¹cych dla stra¿y Wrót Baldura, czy innych moich znajomoœci – nie wahaj siê prosiæ.~
+@23 = ~Moja propozycja p³ynê³a prosto z serca, ale nie przeczê, ¿e dobro mojego miasta te¿ gra tu rolê. Ka¿dy, kto bra³ udzia³ w tamtym spisku, mo¿e zostaæ ponownie wykorzystany, by uderzyæ w P³omienn¹ Piêœæ, a tym samym zagroziæ samym Wrotom Baldura.~
+@24 = ~To szlachetna oferta, niezale¿nie od pobudek. Przyjmij moje najszczersze podziêkowania.~

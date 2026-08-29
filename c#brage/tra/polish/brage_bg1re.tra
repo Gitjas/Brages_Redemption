@@ -1,0 +1,37 @@
+////////////////////////////////////////////////////////////
+// BRAGE_BG1RE.TRA - REWIZJA STYLISTYCZNA
+////////////////////////////////////////////////////////////
+
+@0 = ~Wiêc próbowa³eœ... próbowa³eœ dotrzymaæ s³owa i przywróciæ ukochanej zdrowie. Rozumiem, co tob¹ kierowa³o, cz³owieku, ale... czy ty widzia³eœ, co jest wokó³ ciebie? W co obróci³eœ w³asny dom?!~
+@1 = ~Tak, wiem... Skupi³em wszystkie wysi³ki na znalezieniu sposobu, by j¹ przywróciæ do ¿ycia. Œrodki, po które siêgn¹³em... by³y konieczne.~
+@2 = ~Ten nekromanta, <CHARNAME>... Pragnienie, by sprowadziæ bliskich z zaœwiatów bez wzglêdu na cenê... Wiem, co czu³ ten cz³owiek. A¿ za dobrze.~
+@3 = ~Dobrze, ¿e ju¿ wyszliœmy z tej nory. *wzdryga siê* Prawdziwa mi³oœæ powinna byæ romantyczna i pachnieæ œwie¿ymi ró¿ami! A nie... œmierci¹ i zw³okami. Ohyda.~
+@4 = ~Ile¿ nieszczêœæ sprowadzi³ ten cz³owiek, kradn¹c z grobów cia³a czyichœ bliskich! Nie wolno w ten sposób zak³ócaæ wiecznego spoczynku.~
+@5 = ~Wybra³ z³¹ drogê, bo bogów nie da siê oszukaæ. Chcia³ odkupiæ ¿ycie, które utraci³, poœwiêcaj¹c inne... przelaæ w³asne cierpienie na postronnych. Mimo to, rozumiem ten ból.~
+@6 = ~Wybra³ z³¹ drogê, to prawda.~
+@7 = ~Mnie te¿ jest jego ¿al. To by³ okrutny los.~
+@8 = ~To przera¿aj¹ce, jak ³atwo mo¿na straciæ z oczu sens w³asnych czynów – tak jak sta³o siê to z tym cz³owiekiem.~
+@9 = ~Widzia³em w tym tylko szczere oddanie. Szkoda, ¿e los im nie sprzyja³.~ ~Widzia³am w tym tylko szczere oddanie. Szkoda, ¿e los im nie sprzyja³.~
+@10 = ~Có¿, to ju¿ za nami. Nie ma sensu o tym d³u¿ej rozprawiaæ.~
+@11 = ~Owszem. Zawsze smutno patrzeæ na taki upadek.~
+@12 = ~Ja... przyznajê, ¿e na u³amek sekundy moje serce zadr¿a³o. Ach, ta dojmuj¹ca chêæ, by ich odzyskaæ! Tak, rozumiem go a¿ nazbyt dobrze. Gdybym tylko mia³ sposoby... gdybym mia³ choæ cieñ szansy, by ich przywróciæ, nie wiem, czy w swej desperacji nie posun¹³bym siê do tego samego.~
+@13 = ~I us³a³byœ swoj¹ drogê cia³ami? W jego przypadku ju¿ martwymi, ale jednak?~
+@14 = ~Nie, ty byœ tego nie zrobi³. Nie straci³byœ z oczu tego, co prawe.~
+@15 = ~Miêdzy oddaniem a obsesj¹ przebiega cienka granica. Kiedy siê j¹ przekroczy, rzadko znajduje siê drogê powrotn¹.~
+@16 = ~Có¿, w takim razie to dobrze, ¿e nie masz takich mo¿liwoœci.~
+@17 = ~Istniej¹ potê¿ne zaklêcia wskrzeszaj¹ce, a jakoœ nie widzê, ¿ebyœ ich szuka³.~
+@18 = ~Co chcesz przez to powiedzieæ? ¯e mia³bym gromadziæ z³oto na rytua³y zamiast oddawaæ je potrzebuj¹cym? <CHARNAME>! Gdybym tak post¹pi³, sta³bym siê dok³adnie kimœ takim jak on!~
+@19 = ~Modlê siê do bogów, bym nigdy nie sta³ siê kimœ takim. Nie po tym, co uczyni³y moje w³asne d³onie. Zostawi³em za sob¹ szlak us³any cia³ami... a ci ludzie, zanim ich dopad³em, têtnili ¿yciem.~
+@20 = ~Dziêkujê za te s³owa. Szczerze ufam, ¿e masz racjê...~
+@21 = ~To okrutna ironia losu. Chcia³ tchn¹æ ¿ycie w swoj¹ ukochan¹ – dos³ownie i w przenoœni – a zamiast tego otoczy³ siê œmierci¹ i nekromancj¹. Zaszy³ siê w norze i zmarnowa³ najlepsze lata ¿ycia...~
+@22 = ~*wzdycha* Tak, ³atwo zatraciæ samego siebie, gdy cel wydaje siê szczytny, a wola jego osi¹gniêcia jest zbyt silna. Pod wieloma wzglêdami rozumiem tego cz³owieka.~
+@23 = ~To bêdzie dla mnie ostrze¿enie. Nic nie zyskam, jeœli zatracê siê w próbach zadoœæuczynienia i zacznê siêgaæ po niegodziwe œrodki... B³agam bogów o si³ê, bym m¹drze po¿ytkowa³ energiê. Chcê pomagaæ, a nie szkodziæ próbami naprawy œwiata – by to, co robiê, nie posz³o tak ZUPE£NIE na marne, jak wysi³ki tego cz³owieka.~
+@24 = ~Oddanie? Tak, ale przerodzi³o siê w szaleñstwo...~
+@25 = ~Ona naprawdê wróci³a, ale nie zdo³a³a udŸwign¹æ brzemienia tego, co trzeba by³o zrobiæ, by j¹ odzyskaæ. Dla nas, œmiertelników, nie ma prostych dróg do spe³nienia takich pragnieñ...~
+
+/* Nowe w v8 */
+@26 = ~Co ty za bzdury pleciesz, cz³owieku? ¯ycie za ¿ycie? Zamordowaæ jedn¹ ukochan¹ osobê, by przywróciæ drug¹? Oto co siê dzieje, gdy ktoœ mniema, ¿e zdo³a nagi¹æ naturalny porz¹dek magii i oszukaæ boskie wyroki! Chcesz tchn¹æ ¿ycie w krew i koœci, przywróciæ komuœ zmys³y bez pomocy bogów? Nie wiem, czy mam siê œmiaæ z twej g³upoty, czy dobyæ miecza na widok takiego ob³êdu! Utrata bliskich to okrutny los, ale kim ty jesteœ, by rozstrzygaæ, kto ma ¿yæ, a kto umrzeæ?!~
+@27 = ~O czym ty mówisz, cz³owieku? ¯ycie za ¿ycie? Zamordowaæ jedn¹ ukochan¹ istotê, by przywróciæ drug¹? Dok³adnie tego siê obawia³em, gdy tamten drugi nekromanta domaga³ siê dostarczania cia³ do swoich makabrycznych badañ! Kim ty jesteœ, by rozstrzygaæ o ¿yciu i œmierci?!~
+@28 = ~Ale... ale to nie musi byæ wcale cz³owiek! Ta istota musi byæ po prostu... kochana...~
+@29 = ~S³ysza³em, ¿e uwolni³eœ Nashkel od duchów b³¹kaj¹cych siê przy moœcie.~ ~S³ysza³em, ¿e uwolni³aœ Nashkel od duchów b³¹kaj¹cych siê przy moœcie.~
+@30 = ~Wieœæ o tym, ¿e to dusze nieszczêœliwych kochanków b³¹ka³y siê w tamtym miejscu, jest doprawdy bolesna. Nie wiem, jak silne mo¿e byæ cierpienie zjawy, ale ukojenie ich bólu by³o dobrym uczynkiem. Stra¿ co rusz dostawa³a o nich zg³oszenia. Pewnie tylko karczmarz bêdzie têskni³ za brzêkiem monet turystów zwabionych legend¹, ale poza tym mieszkañcy Nashkel na pewno s¹ wdziêczni, ¿e te niepokoje siê skoñczy³y.~

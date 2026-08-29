@@ -1,0 +1,81 @@
+/* SoD quest "missing refugee girl" */
+@100000 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego~
+
+@100001 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Spotkaliœmy zrozpaczonego mê¿czyznê, który szuka swojej siostrzenicy, Tildy. Na Prze³êczy Umar³ego goni³y ich dzikie dziki i Tilda uciek³a w nieznanym kierunku. Jeœli j¹ znajdziemy, powinniœmy sprowadziæ j¹ do wuja, który czeka obozie koalicji. Powinien znajdowaæ siê w pobli¿u namiotów uzdrowicieli.~ 
+
+@100002 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Tilda siedzi na wysokiej jodle w pó³nocno-zachodniej czêœci Prze³êczy Umar³ego. Nie chce zejœæ – przynajmniej dopóki jedyne, co robimy, to uprzejme j¹ prosimy. Muszê znaleŸæ sposób, by j¹ uratowaæ, nie strasz¹c jej i zdobywaj¹c jej zaufanie. Jej wuj powinien móc w tym pomóc. Musimy wróciæ do obozu koalicji i go o to spytaæ. Mo¿emy te¿ przestaæ siê cackaæ i znaleŸæ sposób, by zmusiæ j¹ do zejœcia na dó³...~ 
+
+@100003 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Odmówiliœmy wujowi pomocy w odnalezieniu siostrzenicy, ale Brage zaoferowa³, ¿e sam siê tym zajmie. Powiedzia³, ¿e zrobi to tak, ¿e nawet nie zauwa¿ê jego zaanga¿owania, a wuj pewnie i tak poprosi o wsparcie ¿o³nierzy, wiêc sprawê uznajê za za³atwion¹.~ 
+
+@100004 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Odmówiliœmy dalszej pomocy wujowi w ratowaniu dziewczynki. Pewnie zwróci siê z tym do ¿o³nierzy, wiêc sprawê uznajê za zamkniêt¹.~ 
+
+@100005 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Wuj zasugerowa³, by zaœpiewaæ Tildzie amnijsk¹ ko³ysankê. Brage zg³osi³ siê na ochotnika – zna tê piosenkê, bo œpiewa³ j¹ w³asnym córkom.~
+
+@100006 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Wuj zasugerowa³, by zaœpiewaæ Tildzie amnijsk¹ ko³ysankê. Nie znam tej piosenki, wiêc muszê znaleŸæ kogoœ, kto potrafi j¹ zaœpiewaæ. Czy Brage nie pochodzi czasem z Amn?~
+
+@100007 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Zwolniliœmy Brage'a z dru¿yny. Ma uratowaæ dziewczynkê, gdy nie bêdzie ju¿ ze mn¹ podró¿owa³, wiêc sprawê uznajê za za³atwion¹.~ 
+
+@100008 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Uda³o nam siê sk³oniæ Tildê do zejœcia z drzewa. Dziewczynka czmychnê³a w krzaki, by na w³asn¹ rêkê wróciæ do wuja! Mam nadziejê, ¿e dotrze tam bezpiecznie. Powinniœmy sprawdziæ to przy nastêpnej wizycie w obozie. Tilda powinna byæ z wujem przy namiotach uzdrowicieli.~
+
+@100009 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Tilda jest ju¿ bezpieczna pod opiek¹ wuja.~
+
+@100010 = ~Zaginiona dziewczynka na Prze³êczy Umar³ego
+
+Uda³o nam siê zmusiæ Tildê do zejœcia z drzewa. Mo¿e i straszenie jej by³o nieco pod³e, ale zadzia³a³o. Uciek³a w zaroœla, by o w³asnych si³ach wróciæ do wuja. Mam nadziejê, ¿e dotrze tam ca³a i zdrowa. Sprawdzimy to, gdy znów bêdziemy w obozie koalicji.~
+
+/* "sword path" - BG1 */
+
+@100015 = ~Œledztwo Brage'a w sprawie przeklêtego miecza~
+
+@100016 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+Brage chce dowiedzieæ siê jak najwiêcej o przeklêtym mieczu. Ma nadziejê odnaleŸæ tych, którzy go wykuli i jemu dostarczyli.~
+
+@100017 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+W ramach poszukiwañ Brage chce odwiedziæ Nalina, kap³ana w œwi¹tyni w Nashkel. Zamierza poprosiæ go o udostêpnienie notatek, które ten sporz¹dzi³ podczas badania przeklêtego miecza.~
+
+@100018 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+Aby dowiedzieæ siê jak najwiêcej o przeklêtym mieczu, Brage chce zasiêgaæ opinii u ekspertów od magicznej broni. S¹dzê, ¿e za takowych mo¿na uznaæ znanych magów, kowali, handlarzy broni¹ oraz kap³anów w wiêkszych œwi¹tyniach.~
+
+@100019 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+Nie mamy ju¿ przeklêtego miecza, wiêc Brage'owi bardzo zale¿y na odebraniu notatek Nalina, kap³ana z Nashkel, który bada³ tê broñ.~
+
+@100020 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+Brage uzna³, ¿e na razie nie bêdzie szuka³ sprawców, którzy maczali palce w wykonaniu i na³o¿eniu kl¹twy na miecz. Zamierza zrobiæ sobie przerwê na czas naszych wspólnych podró¿y wzd³u¿ Wybrze¿a Mieczy.~
+
+@100021 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+Brage odebra³ od Nalina notatki dotycz¹ce przeklêtego miecza. Powinny one okazaæ siê bardzo pomocne w jego poszukiwaniach, nawet jeœli nie dysponuje ju¿ sam¹ broni¹.~
+
+@100022 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+Brage jest zadowolony z dotychczasowych postêpów w œledztwie i nie wymaga ju¿, byœmy wypytywali o miecz. Bêdê to jednak robiæ dalej na w³asn¹ rêkê – mo¿e trafiê na Ÿród³o, które wyjawi nam coœ nowego. Brage planuje powróciæ do szukania sprawiedliwoœci po tym, jak nasze drogi siê rozejd¹.~ 
+@100023 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+Brage uzna³ wyniki naszego œledztwa za wystarczaj¹ce, wiêc nie bêdê ju¿ o nic wiêcej wypytywaæ. Zamierza on kontynuowaæ poszukiwanie sprawiedliwoœci na w³asn¹ rêkê, gdy nasza wspólna przygoda dobiegnie koñca.~
+/* "sword path" - SoD */
+@100024 = ~Œledztwo Brage'a w sprawie przeklêtego miecza
+
+Brage otrzyma³ wiadomoœæ dotycz¹c¹ osób odpowiedzialnych za handel przeklêtym orê¿em. Ma pewien trop, ale nie podejmie go, dopóki Caelar i jej krucjata nie zostan¹ powstrzymane.~

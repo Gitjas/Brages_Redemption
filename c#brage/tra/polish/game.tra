@@ -1,0 +1,187 @@
+////////////////////////////////////////////////////////////
+// GAME.TRA - T£UMACZENIA SYSTEMOWE, OPISY I DIALOGI SO£TYSÓW
+////////////////////////////////////////////////////////////
+
+@0 = ~Nie! NIE!! Za nic nie dotknê ju¿ tego przeklêtego miecza, <CHARNAME> – nie zmuszaj mnie do tego!~
+@1 = ~Zapytany o przesz³oœæ, BRAGE odchrz¹kuje i przez chwilê siê waha. Po chwili opowiada o swoim pochodzeniu z Athkatli w Amn, o s³u¿bie w tamtejszej stra¿y oraz o czasach, gdy by³ kapitanem w Nashkel. „Mia³em najwspanialsz¹ ¿onê i trzy cudowne córki – dopóki nie wzi¹³em do rêki tego przeklêtego miecza. Resztê ju¿ znasz. Proszê, nie ka¿ mi opowiadaæ o tym ponownie”.~
+//@2 = 
+@3 = ~Kiedy skoñczymy i nasze drogi siê rozejd¹, wyruszê na poszukiwania twórcy tego przeklêtego ostrza. Udam siê do Waterdeep i rozpocznê œledztwo u p³atnerza, który wyku³ orygina³ – w koñcu falsyfikat nosi³ jego pieczêæ. Nie spodziewam siê znaleŸæ tam zbyt wiele, muszê jednak sprawdziæ ten trop.~
+@4 = ~Ajantisie, jeœli twoje kroki równie¿ skieruj¹ siê ku Waterdeep, moglibyœmy podró¿owaæ razem.~
+@5 = ~To znakomity pomys³, Brage. Z radoœci¹ przyjmê twoje towarzystwo w drodze.~
+@6 = ~Skoro nasze zadanie dobieg³o koñca, ruszam do Waterdeep.~
+
+/* new for v6.2 */
+@7 = ~Hanna~
+
+@110 = ~Miecz Brage'a~
+@111 = ~Miecz oburêczny Brage'a +1~
+
+/* unidentified description bg1:totsc */
+@112 = ~Miecz oburêczny wywodzi siê od miecza d³ugiego. P³atnerze od zawsze szukali sposobów, aby ulepszaæ istniej¹ce bronie. W przypadku miecza d³ugiego zdecydowano siê na wyd³u¿enie ostrza, ale w konsekwencji nale¿a³o uczyniæ to samo z rêkojeœci¹, gdy¿ do w³aœciwego wymachiwania mieczem niezbêdne by³y obie d³onie. G³ówn¹ funkcj¹ mieczy oburêcznych jest przecinanie na pó³ rycerzy konnych oraz prze³amywanie formacji pikinierów. 
+
+To miecz, który Brage zamówi³ w Waterdeep.
+
+PARAMETRY:
+
+Obra¿enia: 1K10
+Typ obra¿eñ: sieczne
+Waga: 15
+OpóŸnienie: 10
+Rodzaj bieg³oœci: miecz oburêczny
+Typ broni: 2-rêczna
+Nie mo¿e u¿ywaæ:
+ Druid
+ Kap³an
+ Mag
+ Z³odziej~
+
+/* identified description bg1:totsc */
+@113 = ~Miecz oburêczny wywodzi siê od miecza d³ugiego. P³atnerze od zawsze szukali sposobów, aby ulepszaæ istniej¹ce bronie. W przypadku miecza d³ugiego zdecydowano siê na wyd³u¿enie ostrza, ale w konsekwencji nale¿a³o uczyniæ to samo z rêkojeœci¹, gdy¿ do w³aœciwego wymachiwania mieczem niezbêdne by³y obie d³onie. G³ówn¹ funkcj¹ mieczy oburêcznych jest przecinanie na pó³ rycerzy konnych oraz prze³amywanie formacji pikinierów. Ten egzemplarz nad wyraz dobrze wywi¹zuje siê ze swojej roli, ze wzglêdu na kilka magicznych zdolnoœci, którymi go obdarzono.
+
+To miecz, który Brage zamówi³ w Waterdeep.
+
+PARAMETRY:
+
+Obra¿enia: 1K10 +1
+TraK0: +1
+Typ obra¿eñ: sieczne
+Waga: 12
+OpóŸnienie: 9
+Rodzaj bieg³oœci: miecz oburêczny
+Typ broni: 2-rêczna
+Nie mo¿e u¿ywaæ:
+ Druid
+ Kap³an
+ Mag
+ Z³odziej~
+
+/* unidentified description tutu / bgt */
+@114 = ~Miecz oburêczny wywodzi siê od miecza d³ugiego. P³atnerze od zawsze szukali sposobów, aby ulepszaæ istniej¹ce bronie. W przypadku miecza d³ugiego zdecydowano siê na wyd³u¿enie ostrza, ale w konsekwencji nale¿a³o uczyniæ to samo z rêkojeœci¹, gdy¿ do w³aœciwego wymachiwania mieczem niezbêdne by³y obie d³onie. G³ówn¹ funkcj¹ mieczy oburêcznych jest przecinanie na pó³ rycerzy konnych oraz prze³amywanie formacji pikinierów. 
+
+To miecz, który Brage zamówi³ w Waterdeep.
+
+PARAMETRY:
+
+Obra¿enia: 1K10
+Typ obra¿eñ: sieczne
+Waga: 12
+OpóŸnienie: 10
+Rodzaj bieg³oœci: miecz oburêczny
+Typ broni: 2-rêczna
+Wymagana si³a: 14
+Nie mo¿e u¿ywaæ:
+ Druid
+ Kap³an
+ Mag
+ Z³odziej~
+
+/* identified description tutu / bgt */
+@115 = ~Miecz oburêczny wywodzi siê od miecza d³ugiego. P³atnerze od zawsze szukali sposobów, aby ulepszaæ istniej¹ce bronie. W przypadku miecza d³ugiego zdecydowano siê na wyd³u¿enie ostrza, ale w konsekwencji nale¿a³o uczyniæ to samo z rêkojeœci¹, gdy¿ do w³aœciwego wymachiwania mieczem niezbêdne by³y obie d³onie. G³ówn¹ funkcj¹ mieczy oburêcznych jest przecinanie na pó³ rycerzy konnych oraz prze³amywanie formacji pikinierów. Ten egzemplarz nad wyraz dobrze wywi¹zuje siê ze swojej roli, ze wzglêdu na kilka magicznych zdolnoœci, którymi go obdarzono.
+
+To miecz, który Brage zamówi³ w Waterdeep.
+
+PARAMETRY:
+
+Obra¿enia: 1K10 +1
+TraK0: +1
+Typ obra¿eñ: sieczne
+Waga: 12
+OpóŸnienie: 9
+Rodzaj bieg³oœci: miecz oburêczny
+Typ broni: 2-rêczna
+Wymagana si³a: 14
+Nie mo¿e u¿ywaæ:
+ Druid
+ Kap³an
+ Mag
+ Z³odziej~
+
+/* identified description bgee / eet */
+@116 = ~Miecz oburêczny wywodzi siê od miecza d³ugiego. P³atnerze od zawsze szukali sposobów, aby ulepszaæ istniej¹ce bronie. W przypadku miecza d³ugiego zdecydowano siê na wyd³u¿enie ostrza, ale w konsekwencji nale¿a³o uczyniæ to samo z rêkojeœci¹, gdy¿ do w³aœciwego wymachiwania mieczem niezbêdne by³y obie d³onie. G³ówn¹ funkcj¹ mieczy oburêcznych jest przecinanie na pó³ rycerzy konnych oraz prze³amywanie formacji pikinierów. Ten egzemplarz nad wyraz dobrze wywi¹zuje siê ze swojej roli, ze wzglêdu na kilka magicznych zdolnoœci, którymi go obdarzono.
+
+To miecz, który Brage zamówi³ w Waterdeep.
+
+PARAMETRY:
+
+Obra¿enia: 1k10 +1
+TraK0: +1
+Typ obra¿eñ: sieczne
+OpóŸnienie: 9
+Rodzaj bieg³oœci: miecz oburêczny
+Typ broni: 2-rêczna
+
+Wymagania:
+– Si³a: 14
+
+Waga: 12~
+
+@125 = ~Miecz oburêczny wywodzi siê od miecza d³ugiego. P³atnerze od zawsze szukali sposobów, aby ulepszaæ istniej¹ce bronie. W przypadku miecza d³ugiego zdecydowano siê na wyd³u¿enie ostrza, ale w konsekwencji nale¿a³o uczyniæ to samo z rêkojeœci¹, gdy¿ do w³aœciwego wymachiwania mieczem niezbêdne by³y obie d³onie. G³ówn¹ funkcj¹ mieczy oburêcznych jest przecinanie na pó³ rycerzy konnych oraz prze³amywanie formacji pikinierów. Ten egzemplarz nad wyraz dobrze wywi¹zuje siê ze swojej roli, ze wzglêdu na kilka magicznych zdolnoœci, którymi go obdarzono.
+
+To miecz, który Brage zamówi³ w Waterdeep.
+
+PARAMETRY:
+
+Obra¿enia: 1k10 +1
+TraK0: +1
+Typ obra¿eñ: sieczne
+OpóŸnienie: 9
+Rodzaj bieg³oœci: miecz oburêczny
+Typ broni: 2-rêczna
+
+Wymagania:
+– Si³a: 14
+
+Waga: 12~
+
+/* new for v8 */
+@126 = ~Na bogów! Co to by³o? Ten ch³opiec zmieni³ siê w biesa!~
+@127 = ~Notatki Nalina~
+@128 = ~Nalin starannym pismem zanotowa³ wszystko, co uda³o mu siê ustaliæ na temat przeklêtego miecza. Wspomnia³ o d³ugoœci i wadze ostrza, a tak¿e o swoich przypuszczeniach co do natury samej kl¹twy. Notatki zdobi szkic przedstawiaj¹cy jelec i g³owniê miecza.
+Nale¿y dopilnowaæ, aby Brage zachowa³ te zapiski – mog¹ okazaæ siê kluczowe w jego œledztwie dotycz¹cym pochodzenia przeklêtej broni.~
+
+/* SoD */
+@500 = ~Tilda~
+@501 = ~Pan Gulliam~
+@502 = ~Dziewczêcy g³os~
+
+/* brage_bd0103.baf */
+@1000 = ~Dziœ ruszamy przeciw krucjacie. Nigdy bym nie przypuszcza³, ¿e tak szybko przyjdzie mi znów przywdziaæ pancerz i ruszyæ na wojnê.~
+@1001 = ~Imponuj¹ca przepaœæ. Nie mia³em pojêcia, ¿e te krypty siêgaj¹ tak g³êboko.~
+@1002 = ~Czysta g³upota! Zniszczony most to nie tylko problem dla nas, to odciêcie drogi na pó³nocne ziemie!~
+@1003 = ~Ta Caelar to niezwykle charyzmatyczna kobieta. Rozumiem, dlaczego ludzie za ni¹ id¹.~
+@1004 = ~Trzeba mieæ okreœlon¹ naturê, by zabijaæ ludzi zwyk³ym poci¹gniêciem dŸwigni. Niepokoi mnie, ¿e przysz³o ci to z tak¹ ³atwoœci¹.~
+@1005 = ~<CHARNAME>! To oszczêdzi³o nam walki, ale by³o zdrad¹ wobec tych, których nazywamy sojusznikami.~
+@1006 = ~<CHARNAME>! Miej siê na bacznoœci. Nie podoba mi siê ten kanion; to idealne miejsce na zasadzkê.~
+@1007 = ~S³ysza³em o rohatyñcach, ale nigdy wczeœniej ¿adnego nie widzia³em.~
+@1008 = ~Do broni!~
+@1009 = ~Wykryto nas! Musimy siê szybko st¹d wynosiæ.~
+@1010 = ~To... to portal do Avernusa! To szaleñstwo!~
+@1011 = ~Próba walki z nami by³a bezcelowa.~
+@1012 = ~Nie mamy innego wyjœcia – musimy znaleŸæ sposób, by zamkn¹æ ten portal od drugiej strony!~
+@1013 = ~To szaleñstwo wreszcie dobieg³o koñca.~
+@1014 = ~Piek³o... Wierzy³em, ¿e tu jest moje miejsce, ale nie w taki sposób.~
+@1015 = ~Szykujmy siê na kolejne ataki! Na pewno ju¿ wiedz¹ o naszej obecnoœci.~
+@1016 = ~Do walki!~
+@1017 = ~Pad³a tu potê¿na bestia. Nie potrafiê sobie nawet wyobraziæ wysi³ku, jakiego wymaga³o jej pokonanie.~
+@1018 = ~Te drzwi wygl¹daj¹ przera¿aj¹co. Nie potrafiê okreœliæ dlaczego, ale budz¹ we mnie dreszcz niepokoju.~
+
+/* brage_bd0101.baf */
+@1050 = ~Bêdê maszerowaæ z P³omienn¹ Piêœci¹...~
+@1051 = ~Cieszê siê, ¿e bêdê móg³ w jakiœ sposób pomóc tym ludziom.~
+@1052 = ~Tak, w powietrzu czuæ wojnê. *wzdycha*~
+
+/* quest bafs */
+@1100 = ~*szlocha*~
+@1101 = ~*t³umi wydawany g³os*~
+@1102 = ~*poci¹ga nosem*~
+@1103 = ~Mo¿na by przysi¹c, ¿e z wielkiej jod³y dobiegaj¹ dŸwiêki przypominaj¹ce szloch dziecka. Jeœli chcesz sprawdziæ ich Ÿród³o, musisz przyjrzeæ siê dok³adniej.~
+@1104 = ~Wpatrujesz siê w mrok spowijaj¹cy jod³ê i w koñcu dostrzegasz ruch poœród ga³êzi.~
+@1105 = ~Musisz podejœæ bli¿ej, aby cokolwiek zrobiæ.~
+
+/* c#brages.baf */
+@1200 = ~Na pewno chcesz dzier¿yæ ten topór? Szansa na utratê zmys³ów mo¿e wydawaæ siê nik³a, lecz gdy to nast¹pi, a obok bêdzie sta³ ktoœ tobie drogi... mo¿esz obudziæ siê w samym œrodku koszmaru.~
+@1201 = ~B³agam, nie ka¿ mi dzier¿yæ tego topora. Szansa na wpadniêcie w sza³ mo¿e wydawaæ siê nik³a, lecz jeœli to siê stanie, gdy ty bêdziesz staæ obok mnie... obaj mo¿emy obudziæ siê w samym œrodku koszmaru.~ ~B³agam, nie ka¿ mi dzier¿yæ tego topora. Szansa na wpadniêcie w sza³ mo¿e wydawaæ siê nik³a, lecz jeœli to siê stanie, gdy ty bêdziesz staæ obok mnie... oboje mo¿emy obudziæ siê w samym œrodku koszmaru.~
+
+/* lines used in several files */
+@200000 = ~Mój towarzysz, Brage, ma przy sobie przeklêty miecz i chcia³by go tobie pokazaæ. Rzucisz na niego okiem? Mo¿e bêdziesz w stanie powiedzieæ nam o nim coœ wiêcej.~
+@200001 = ~Mój towarzysz, Brage, zebra³ informacje o pewnym przeklêtym mieczu. Chcia³by ci je przedstawiæ – mo¿esz do wys³uchaæ i powiedzieæ nam, co o tym s¹dzisz?~
