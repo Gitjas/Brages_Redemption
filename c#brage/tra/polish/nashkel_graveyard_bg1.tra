@@ -1,0 +1,62 @@
+@0 = ~<CHARNAME>, kiedy ruszy³em z tob¹ w drogê, chcia³em jak najszybciej opuœciæ Nashkel. Pragn¹³em uciec od wspomnieñ... od bólu, który nios¹, od pe³nych potêpienia spojrzeñ mieszkañców... ale przede wszystkim od w³asnego poczucia winy.~
+@1 = ~Ja... nie by³o mnie na ich pogrzebie. Moja ¿ona i córki zosta³y pochowane, gdy wci¹¿ uznawano mnie za „zaginionego” – gdy ow³adniêty sza³em przeklêtego miecza pustoszy³em te ziemie. Proszê, jeœli znów bêdziemy w pobli¿u Nashkel... przejdŸmy obok cmentarza. Chcê tylko zobaczyæ ich grób... choæ ten jeden raz. To moje najwiêksze pragnienie.~
+@2 = ~Wizyta Brage'a na grobach najbli¿szych
+
+Brage poprosi³ o umo¿liwienie mu odwiedzenia rodzinnego grobu w Nashkel. Choæ nie narzuca³ siê ze swoj¹ proœb¹, da³o siê odnieœæ wra¿enie, ¿e bardzo by doceni³, gdybyœmy przy najbli¿szej okazji skierowali siê na tamtejszy cmentarz.~
+@3 = ~Nashkel! <CHARNAME>, proszê, skierujmy nasze kroki w stronê cmentarza.~
+@4 = ~Nie musisz nas wci¹gaæ w tak osobiste sprawy, Brage. IdŸ sam, spotkamy siê póŸniej.~
+@5 = ~Oczywiœcie, Brage. Ruszajmy tam natychmiast.~
+@6 = ~Dobrze, ale najpierw muszê za³atwiæ coœ innego. Zajdziemy tam, jeœli nadarzy siê okazja.~
+@7 = ~Nie mam cierpliwoœci, by sterczeæ przy nagrobkach. IdŸ sam.~
+@8 = ~Dziêkujê ci.~
+@9 = ~Oczywiœcie. Znajdziesz mnie póŸniej w œwi¹tyni.~
+@10 = ~Wizyta Brage'a na grobach najbli¿szych
+
+Brage uda³ siê na cmentarz. Zapowiedzia³, ¿e po wszystkim bêdzie na nas czeka³ w œwi¹tyni Helma.~
+@11 = ~A wiêc jesteœmy na miejscu... po tym wszystkim, co siê wydarzy³o.~
+@12 = ~Brage? Patrzcie, to Brage! Tam, przy grobach!~
+@13 = ~Co ON tutaj robi?~
+@14 = ~Có¿, jego rodzina tutaj le¿y...~
+@15 = ~Móg³byœ mieæ w sobie choæ krztynê przyzwoitoœci i trzymaæ siê z dala od miejsca, które sam pomog³eœ zape³niæ cia³ami! Ty morderco! Po co tu przychodzisz i m¹cisz spokój ¿a³obników!~
+@16 = ~Dobra kobieto... nie wypieram siê tego, co uczyni³y moje rêce, ale nie nazywaj mnie morderc¹.~
+@17 = ~W³aœnie. Brage nie odpowiada za to, do czego zmusi³ go ten przeklêty orê¿.~
+@18 = ~Ktoœ tu szuka guza?~
+@19 = ~*nic nie mów*~
+@20 = ~O, sprowadzi³eœ sobie obstawê, co?~
+@21 = ~Czy ten „przeklêty miecz” to wci¹¿ ta sama marna wymówka, któr¹ chcesz siê wybielaæ?~
+@22 = ~Dajcie spokój, wszyscy wiedz¹, ¿e miecz by³ przeklêty. Nawet kap³an Nalin to potwierdzi³.~
+@23 = ~Nie jesteœ tu mile widziany, Brage.~
+@24 = ~Dobrzy ludzie... b³agam was. Moja ukochana rodzina spoczywa w tej ziemi...~
+@25 = ~Zaszlachtowana przez ciebie, tak samo jak nasz Tamien! Nawet nie wa¿ siê zbli¿aæ do jego grobu, ty morderco!~
+@26 = ~Dajcie mu ju¿ spokój. Przeszed³ uczciwy proces i zosta³ os¹dzony.~
+@27 = ~Uczciwy proces? Wolne ¿arty! Czy to przywróci ¿ycie mojemu Tamienowi?~
+@28 = ~ChodŸ, Marlene, nie powinnaœ siê tak denerwowaæ. ChodŸmy st¹d.~
+@29 = ~Ja... nie zdo³a³em dojœæ do grobu. Byli tam ludzie... oskar¿ali mnie, wyzywali od morderców... krzyczeli, ¿e nie mam prawa tu byæ.~
+@30 = ~Tyle nienawiœci... Ale oni maj¹ racjê. Nie powinienem kalaæ spokoju tych, którym odebra³em ¿ycie. Ja... odwiedzê ich innym razem. PóŸniej, gdy up³ynie wiêcej czasu...~
+@31 = ~Brage, nie. Przecie¿ s³ysza³eœ te¿ g³osy tych, którzy stanêli w twojej obronie. Nie zauwa¿y³eœ ich?~
+@32 = ~Jestem pewien, ¿e ci ludzie nie mówi¹ w imieniu ca³ego Nashkel. Po prostu krzycz¹ najg³oœniej, jak to zwykle bywa.~ ~Jestem pewna, ¿e ci ludzie nie mówi¹ w imieniu ca³ego Nashkel. Po prostu krzycz¹ najg³oœniej, jak to zwykle bywa.~
+@33 = ~Brage, to grób twojej rodziny, masz pe³ne prawo tutaj byæ.~
+@34 = ~Kim ty jesteœ? Ch³opcem do bicia dla bandy frustratów? Niech sobie ujadaj¹, ile chc¹.~
+@35 = ~Có¿, to by³a twoja szansa, Brage. I tak nie mamy czasu, by tu d³u¿ej sterczeæ.~
+@36 = ~Doceniam twoje dobre s³owo, ale...~
+@37 = ~*zaciska zêby* ChodŸmy st¹d. Nie ma tu dla mnie miejsca.~
+@38 = ~Brage! Brage, czy to ty?~
+@39 = ~Na litoœæ bogów. Czy to siê nigdy nie skoñczy?~
+@40 = ~...Hanna? B³agam, tylko nie ty. Ja te¿ ich op³akujê, Hanno. Nie zabi³em ich z w³asnej woli! Bêdê pokutowa³. Przysiêgam ci, odkupiê swe winy!~
+@41 = ~Wiem, ¿e wcale tego nie chcia³eœ, Brage. Wszyscy o tym wiedz¹. Niektórzy s¹ po prostu zaœlepieni gniewem. Nie rozumiej¹, jak mog³o dojœæ do takiej tragedii i desperacko szukaj¹ winnego. Stracili bliskich, a w wielu domach tak¿e jedynych ¿ywicieli rodzin. To nie twoja wina, Brage... ale sta³o siê, co siê sta³o i nic tego nie zmieni.~
+@42 = ~Ja... sam zadajê sobie te pytania. Poczucie winy mnie nie opuszcza, Hanno.~
+@43 = ~Wiem o tym, ale nie musisz siê ukrywaæ, Brage. Masz tu przyjació³, którzy wci¹¿ przyjm¹ ciê z otwartymi ramionami. Betty by³a z tob¹ szczêœliwa. Mia³a szczêœcie, ¿e ciê mia³a. Tak, szczêœcie! Nie zaprzeczaj, Brage, jesteœ dobrym cz³owiekiem. Ona o tym wiedzia³a. Jestem pewna, ¿e wybaczy³aby ci to, co siê sta³o.~
+@44 = ~Hanno, ja... dziêkujê ci. Dziêkujê!~
+@45 = ~¯egnaj, Brage. Niech bogowie czuwaj¹ nad tob¹.~
+@46 = ~To by³a Hanna, nasza s¹siadka i najbli¿sza przyjació³ka mojej ¿ony. Gdy us³ysza³em to z jej ust... poczu³em siê tak, jakby przemówi³a do mnie sama Betty...~
+@47 = ~Zmieni³em zdanie. Muszê zobaczyæ ten grób. Chcê byæ blisko mojej ¿ony, choæby przez chwilê... To nie zajmie d³ugo. Wrócê w mgnieniu oka.~
+@48 = ~*wypuszcza powietrze* A wiêc jestem. To... to godny nagrobek. I ktoœ posadzi³ maki... Wybacz, coœ mi wpad³o do oka...~
+@49 = ~<CHARNAME>... Dziêkujê, ¿e mnie tu przywiod³eœ. To wszystko... potoczy³o siê inaczej, ni¿ s¹dzi³em, ale dobrze, ¿e tu przyszliœmy. Có¿ to by³ za dzieñ – czujê siê, jakbym zosta³ jednoczeœnie przeklêty i pob³ogos³awiony.~ ~<CHARNAME>... Dziêkujê, ¿e mnie tu przywiod³aœ. To wszystko... potoczy³o siê inaczej, ni¿ s¹dzi³em, ale dobrze, ¿e tu przyszliœmy. Có¿ to by³ za dzieñ – czujê siê, jakbym zosta³ jednoczeœnie przeklêty i pob³ogos³awiony.~
+@50 = ~Wizyta Brage'a na grobach najbli¿szych
+
+Wizyta Brage'a na cmentarzu zosta³a przyæmiona przez mieszkañców, którzy wci¹¿ wini¹ go za dawne czyny, ale na miejscu pojawili siê te¿ przyjaciele nios¹cy mu wsparcie. Myœlê, ¿e odnalaz³ dziœ choæ odrobinê spokoju.~
+@51 = ~S³owa Hanny da³y mi do myœlenia... Przysi¹g³em wspieraæ rodziny, które skrzywdzi³em, i robi³em to najlepiej, jak potrafi³em. Mój dom nie nale¿y ju¿ do mnie, nie zosta³ mi te¿ ¿aden maj¹tek poza tym, co niezbêdne do prze¿ycia. Ruszy³em z tob¹, by dopaœæ winnych tej tragedii i wierzy³em... wierzy³em, ¿e to przeb³aga mieszkañców. Nie dostrzeg³em jednak, ¿e choæ moja misja jest szlachetna, w ¿aden sposób nie pomaga im w zmaganiach z codziennoœci¹...~
+@52 = ~Czy¿bym znów popad³ w pychê? Czy naprawdê liczy³em na ich uznanie... na wdziêcznoœæ? Muszê nauczyæ siê ¿yæ ze œwiadomoœci¹, ¿e to mo¿e nigdy nie nast¹piæ, i nie zbaczaæ z obranej œcie¿ki odkupienia. Nie bêdê nienawidzi³ samego siebie ani oskar¿a³ bogów. Ca³y swój gniew skierujê przeciwko naszym wrogom – to jedyny godny sposób.~
+@53 = ~Mój cel jest odt¹d dwojaki: bêdê œciga³ i oddawa³ w rêce sprawiedliwoœci tych, którzy dopuœcili siê podobnie nikczemnych czynów. Jednoczeœnie bêdê stara³ siê zapewniæ byt tym, którzy przeze mnie stracili bliskich lub jedynych ¿ywicieli rodzin – i uczyniê to, nie oczekuj¹c w zamian wybaczenia.~
+@54 = ~<CHARNAME>... Dziêkujê ci za jasny cel, który pomog³eœ mi odnaleŸæ. Ju¿ zawsze bêdê op³akiwa³ moj¹ ukochan¹ i nasze córki, a poczucie winy nigdy mnie nie opuœci. Teraz jednak to w³aœnie pamiêæ o nich da mi si³ê, by szukaæ odkupienia – przed obliczem bogów i w oczach ludzi, których skrzywdzi³em.~ ~<CHARNAME>... Dziêkujê ci za jasny cel, który pomog³aœ mi odnaleŸæ. Ju¿ zawsze bêdê op³akiwa³ moj¹ ukochan¹ i nasze córki, a poczucie winy nigdy mnie nie opuœci. Teraz jednak to w³aœnie pamiêæ o nich da mi si³ê, by szukaæ odkupienia – przed obliczem bogów i w oczach ludzi, których skrzywdzi³em.~
+@55 = ~Wizyta Brage'a na grobach najbli¿szych~

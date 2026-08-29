@@ -1,0 +1,29 @@
+////////////////////////////////////////////////////////////
+// PID.TRA - DIALOGI Z INICJATYWY GRACZA (Z TAGAMI)
+////////////////////////////////////////////////////////////
+
+@0 = ~S³ucham?~
+@1 = ~Jak siê czujesz?~
+@2 = ~Dlaczego podnios³eœ ten miecz? Po co u¿ywaæ magicznej broni, której siê nie zna?~
+@3 = ~Chcesz porozmawiaæ o swojej rodzinie?~
+@4 = ~Opowiesz mi coœ o sobie?~
+@5 = ~Niewa¿ne, ruszajmy dalej.~
+@6 = ~Czujê siê zdruzgotany. Mam wra¿enie, jakbym dŸwiga³ na barkach ciê¿ar ca³ego œwiata, a przecie¿ tak niewiele mogê zrobiæ, by naprawiæ swoje b³êdy.~
+@7 = ~Hm? Co takiego? Wybacz, zamyœli³em siê.~
+@8 = ~Dziêkujê, ¿e zabra³eœ mnie ze sob¹. Pragnê postawiæ przed obliczem sprawiedliwoœci tych, którzy zgotowali mojej rodzinie ten los.~ ~Dziêkujê, ¿e zabra³aœ mnie ze sob¹. Pragnê postawiæ przed obliczem sprawiedliwoœci tych, którzy zgotowali mojej rodzinie ten los.~
+@9 = ~Nie potrafiê przestaæ myœleæ o ¿onie i córkach... Lepiej jednak do tego nie wracaæ.~
+@10 = ~Dziêkujê, poradzê sobie.~
+@11 = ~Dziêkujê, ¿e pytasz. Wci¹¿ myœlê o bliskich, których straci³em, lecz te wspomnienia nie odci¹gn¹ mnie od naszych zadañ.~
+@12 = ~To pytanie, którym sam siê zadrêczam... Skrzynia z broni¹ by³a opatrzona pieczêci¹ kowala z Waterdeep – a przynajmniej tak mi siê wtedy zdawa³o. To by³ drugi raz, gdy zamawialiœmy u niego orê¿, wiêc zna³em ten znak. Mimo to uznanie bez sprawdzenia, ¿e miecz jest tym samym, który zamówi³em, by³o co najmniej nieroztropne. Zastawiono na mnie zmyœln¹ pu³apkê, a ja wpad³em w ni¹ w chwili skrajnego wycieñczenia i pod presj¹ czasu.~
+@13 = ~Moja ¿ona mia³a na imiê Betty. Mia³a piêkne, czarne w³osy, a z jej oczu bi³ niezwyk³y blask... a¿ do chwili, gdy rzuci³a siê wprost na moje ostrze, by chroniæ nasze córki... Wybacz, <CHARNAME>, nie potrafiê... Nie dam rady o nich rozmawiaæ.~
+@14 = ~Nie ma zbyt wiele do opowiadania. By³em kapitanem amnijskiej stra¿y w Nashkel. Skierowano mnie tam na kilka lat przed wybuchem kryzysu ¿elaza. Wczeœniej s³u¿y³em jako porucznik w innym miasteczku, a jeszcze wczeœniej stacjonowa³em jako zwyk³y ¿o³nierz pod Athkatl¹. Karierê wojskow¹ zacz¹³em wczeœnie; by³em jedynym dzieckiem starszych ju¿ rodziców. Zmarli kilka lat temu. Mia³em w³asn¹, wspania³¹ rodzinê... ale tê czêœæ historii ju¿ znasz.~
+
+/* Nowe w v8.0 - Œledztwo */
+@15 = ~Jak ci siê powodzi³o, odk¹d siê rozstaliœmy?~
+@16 = ~Co sprowadzi³o ciê z powrotem do Wrót Baldura po wyprawie do Waterdeep?~
+@17 = ~Co próbowa³eœ osi¹gn¹æ w Czarodziejskich Rozmaitoœciach, kiedy siê spotkaliœmy?~
+@18 = ~Skupi³em siê na odnalezieniu winnych podrzucenia miecza. Dotar³em a¿ do Waterdeep, by osobiœcie porozmawiaæ z kowalem, który wyku³ moje prawdziwe ostrze. Jeden szczegó³ jest szczególnie zastanawiaj¹cy, a mianowicie Borda mia³ przy sobie mój orygina³. Oznacza to, ¿e w³aœciwa broñ mia³a opuœciæ kuŸniê zgodnie z planem, a mimo to przeklêty miecz trafi³ do mnie z autentycznie wygl¹daj¹c¹ pieczêci¹. Kowal by³ tym wstrz¹œniêty. Gildia rzemieœlnicza wszczê³a oficjalne dochodzenie. Obiecali daæ znaæ, jeœli czegoœ siê dowiedz¹. Na razie nie mam wiêcej wieœci, ale ufam, ¿e w koñcu nadejd¹.~
+@19 = ~Nie uwierzysz jednak, kto zorganizowa³ transport tej broni – handlarz powi¹zany z ¯elaznym Tronem! Nic dziwnego, ¿e o wszystkim wiedzieli. Podejrzewam, ¿e Sarevok mia³ wgl¹d w ca³¹ dokumentacjê. Po upadku ¯elaznego Tronu tamtejsze archiwa zosta³y zniszczone, wiêc ten trop siê urywa.~
+@20 = ~Nie maj¹c innych tropów, wróci³em do Wrót Baldura, gdzie mieœci³a siê kwatera g³ówna ¯elaznego Tronu. Musia³em coœ robiæ w oczekiwaniu na wieœci z Waterdeep o ewentualnym przecieku w szeregach kowali. Mia³em nadziejê, ¿e po chaosie, jaki wywo³a³ Sarevok, sytuacja w mieœcie nieco siê uspokoi³a, a sama organizacja okrzep³a. Pytania o handlarza, który wys³a³ oryginalny miecz, na niewiele siê zda³y. Nikt nic nie wie – wyparli siê nawet znajomoœci nazwiska, które poda³ mi kowal. Moje dociekania tylko ich zirytowa³y. Nie maj¹ najmniejszego zamiaru mi pomagaæ. Nawet jeœli coœ wiedz¹, nie dowiem siê tego od nich.~
+@21 = ~Kowal przekaza³ mi szczegó³owe informacje o magicznych sk³adnikach swoich pieczêci. Okazuje siê, ¿e to nie s¹ zwyk³e b³yskotki. Oznacza to, ¿e nie by³em ca³kowicie zaœlepiony ani g³upi, bior¹c ten miecz do rêki. Mia³em solidne podstawy wierzyæ, ¿e to ten w³aœciwy!~
+@22 = ~Sk³adniki potrzebne do ich wytworzenia s¹ rzadkie. Mo¿na je kupiæ tylko w kilku miejscach, a Czarodziejskie Rozmaitoœci s¹ jednym z nich. ¯elazny Tron z pewnoœci¹ mia³ w³asne Ÿród³a, ale uzna³em, ¿e warto spróbowaæ. Skoro ich siedziba jest tutaj, istnia³a szansa, ¿e sk³adali zamówienia u Halbazzera. To by³y p³onne nadzieje. Nie tylko dlatego, ¿e we Wrotach Baldura panuje chaos przez t³umy uchodŸców, a sam Drin ma teraz na g³owie wa¿niejsze sprawy, ale te¿ dlatego, ¿e musia³bym go nak³oniæ do otwarcia ksi¹g rachunkowych i wyjawienia nazwisk klientów. Lepiej nie bêdê powtarza³, co mi odburkn¹³, gdy go o to zapyta³em.~

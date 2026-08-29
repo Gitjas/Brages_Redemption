@@ -1,0 +1,26 @@
+////////////////////////////////////////////////////////////
+// CROSSMOD: BRAGE I FINCH (WERSJA WYG£ADZONA)
+////////////////////////////////////////////////////////////
+
+@0 = ~Niech to szlag. Wiedzia³em, ¿e lorda i lady Fenric ³atwo wyprowadziæ z równowagi, ale to naprawdê niefortunny obrót spraw. Przykro mi, Finch, ¿e nie mam ju¿ w Nashkel ¿adnych wp³ywów. Znalezienie k¹ta w posiad³oœci by³o wystarczaj¹co trudne – obawiam siê, ¿e twoje plany dotycz¹ce biblioteki utknê³y w martwym punkcie.~
+@1 = ~Jesteœmy bardzo wdziêczni za pañsk¹ goœcinê i zgodê na umieszczenie tu biblioteki. Nie bêdziemy niepokoiæ domowników bardziej, ni¿ to konieczne.~
+@2 = ~Przykro mi, Finch, ¿e musisz siê tak u¿eraæ z t¹ bibliotek¹. Wyznam szczerze, ¿e kiedy us³ysza³em o tym pomyœle, nie uzna³em go za sprawê niecierpi¹c¹ zw³oki. Znalezienie dla niej miejsca równie¿ zesz³o na dalszy plan. Rozwa¿ano wprawdzie, czy ksiêgozbiór móg³by mieœciæ siê w koszarach, ale uzna³em, ¿e wpuszczenie tam cywilów wprowadzi³oby chaos. Stra¿, przy obecnych brakach kadrowych, po prostu nie mog³aby pilnowaæ porz¹dku jeszcze i tam.~
+@3 = ~Có¿, uwa¿am, ¿e dwór to dobre miejsce na start! Nie powinniœmy sprawiaæ wra¿enia, ¿e ksi¹¿ek trzeba pilnowaæ pod broni¹ – straszenie ludzi to fatalny pomys³!~
+@4 = ~O tej stronie medalu nawet nie pomyœla³em. To nieco uspokaja moje sumienie; wczeœniej s¹dzi³em, ¿e ucinaj¹c dyskusjê o koszarach, wyrz¹dzi³em ci niedŸwiedzi¹ przys³ugê.~
+@5 = ~Och, nie martw siê tym! Nie chcia³am moj¹ bibliotek¹ sprawiaæ k³opotów ani zawracaæ nikomu g³owy. No... mo¿e lord i lady Fenric maj¹ na ten temat inne zdanie, ale – skupmy siê na szukaniu wartoœciowych ksi¹g, zamiast martwiæ siê na zapas!~
+@6 = ~Podziwiam twój hart ducha, Finch. Otwieranie biblioteki w tych pe³nych chaosu czasach to wielki czyn.~
+@7 = ~Och, ale przecie¿ nie ma z³ych czasów na otwarcie biblioteki! A mo¿e po prostu nigdy nie ma na to rzeczywiœcie dobrej chwili? Zreszt¹, gdyby ka¿dy by³ zachwycony i wdziêczny, to biblioteki pewnie nie by³yby a¿ tak potrzebne – na pewno nie tak bardzo, jak wtedy, gdy napotyka siê opór i próby t³amszenia wiedzy!~
+@8 = ~Cieszê siê, ¿e Berrun dostrzeg³ w tym sens. Nashkel wiele zyska na twoim trudzie, Finch.~
+@9 = ~Dziêkujê ci, Brage! Obojgu nam zale¿y przecie¿ na dobru miasta, nieprawda¿? Nashkel to takie piêkne miejsce... Brakuje mu tylko porz¹dnej czytelni!~
+@10 = ~„Nashkel: Historia ludowa” – ca³kiem zgrabne podsumowanie dawnych dziejów. Mam szczêœcie, ¿e tej ksi¹¿ki nie napisano niedawno, bo pewnie znalaz³bym tam wzmiankê o moich... „osi¹gniêciach”.~
+@11 = ~Tak, ma³o kto rozumie, ¿e marzenie o trafieniu do kronik rzadko spe³nia siê dziêki szlachetnym uczynkom. Czêœciej trafia siê tam przez wielkie nieszczêœcia, które przynosz¹ ruinê! Niektórzy d¹¿¹ do tego œwiadomie i w³aœnie wtedy rodzi siê prawdziwa niedola!~
+@12 = ~Zdecydowanie nigdy nie pragn¹³em trafiæ na karty historii.~
+@13 = ~Och, naturalnie! Dla bohatera oznacza to ¿ycie pe³ne wyrzeczeñ i bolesnych wyborów. Wspaniale jest jednak obserwowaæ kogoœ, kto ma do tego dar – dopilnujê, by œwiat dowiedzia³ siê o czynach, których dokona³ <CHARNAME>!~ ~Och, naturalnie! Dla bohatera oznacza to ¿ycie pe³ne wyrzeczeñ i bolesnych wyborów. Wspaniale jest jednak obserwowaæ kogoœ, kto ma do tego dar – dopilnujê, by œwiat dowiedzia³ siê o czynach, których dokona³a <CHARNAME>!~
+@14 = ~Brage, nie mogê ci jednak obiecaæ, ¿e z czasem nie powstanie jakiœ odpis o tobie i tym przeklêtym mieczu...~
+@15 = ~Rozumiem. To nieuniknione. Zreszt¹ wyjdzie na dobre, jeœli te spiski wymierzone w stra¿ zostan¹ zapamiêtane ku przestrodze. To tylko moja marna duma ka¿e mi mieæ nadziejê, ¿e œwiat zapamiêta mnie z czegoœ wiêcej. Jak jednak sama rzek³aœ – najszybciej odciska siê piêtno na historii, sprowadzaj¹c nieszczêœcie. Pióro jest potê¿niejsze od miecza, bo to ono decyduje, jak przysz³e pokolenia oceni¹ nasze czyny.~
+@16 = ~Có¿, chyba wiem, kto zostanie bibliotekark¹ w Nashkel, prawda? Szepnê jej s³ówko, by dopilnowa³a, ¿ebyœ zosta³ zapamiêtany jako znakomity dowódca oraz kochaj¹cy m¹¿ i ojciec, który pad³ ofiar¹ podstêpu!~
+@17 = ~Ja... z ca³ego serca ci dziêkujê, Finch. Pierwszy raz czujê wdziêcznoœæ na myœl o tym, ¿e ktoœ chce opisaæ moje losy.~
+@18 = ~Ca³a przyjemnoœæ po mojej stronie! Pozwól tylko, ¿e przygotujê pióro i zadam ci kilka pytañ o to, jak to wszystko siê zaczê³o!~
+@19 = ~Chêtnie odpowiem na twoje pytania, Finch. Daj mi tylko trochê czasu, bym móg³ w pe³ni pogodziæ siê z moj¹ rol¹ w tej tragedii.~
+@20 = ~Oczywiœcie! Gdy nadejdzie w³aœciwy czas i bêdziesz gotowy, ja bêdê czekaæ z inkaustem w d³oni!~
+@21 = ~...Ta perspektywa przera¿a mnie bardziej ni¿ jakiekolwiek starcie, w którym bra³em udzia³. Pióro jest doprawdy potê¿niejsze od miecza...~

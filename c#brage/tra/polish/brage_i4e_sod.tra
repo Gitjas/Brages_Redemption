@@ -1,0 +1,19 @@
+////////////////////////////////////////////////////////////
+// IMOEN 4 EVER (SoD): RELACJA BRAGE - IMOEN
+////////////////////////////////////////////////////////////
+
+@0 = ~Imoen, w Amn ka¿dy, kto para siê magi¹, musi przez lata szkoliæ siê pod okiem mistrza, zanim wolno mu samodzielnie rzucaæ czary. Ty spêdzi³aœ u ksiê¿nej Jannath zaledwie kilka tygodni, a potem uzna³aœ, ¿e wolisz iœæ przeciw Caelar.~
+@1 = ~Uch... oczywiœcie, ¿e musia³eœ mnie zganiæ za zbyt wczesne porzucenie nauki.~
+@2 = ~Ju¿ wczeœniej da³eœ mi jasno do zrozumienia, ¿e nie pochwalasz mojego „majstrowania” przy magii, jeœli nie znajdê sobie porz¹dnego nauczyciela.~
+@3 = ~Rozumiem twoje obawy. Mia³am dobrego nauczyciela – œwietnego, naprawdê. Takiego, u którego wielu magów marzy³oby siê uczyæ. A jednak... oto jestem, wolê podró¿owaæ z przyjacielem.~ ~Rozumiem twoje obawy. Mia³am dobrego nauczyciela – œwietnego, naprawdê. Takiego, u którego wielu magów marzy³oby siê uczyæ. A jednak... oto jestem, wolê podró¿owaæ z przyjació³k¹.~
+@4 = ~Ruszaj¹c za t¹, która skrzywdzi³a ciebie i jego. Imoen, doskonale rozumiem ten impuls – tê POTRZEBÊ œcigania tych, którzy wyrz¹dzili krzywdê tobie i bliskim. Wiem jednak, jak wa¿ne jest, by byæ przygotowanym.~ ~Ruszaj¹c za t¹, która skrzywdzi³a ciebie i j¹. Imoen, doskonale rozumiem ten impuls – tê POTRZEBÊ œcigania tych, którzy wyrz¹dzili krzywdê tobie i bliskim. Wiem jednak, jak wa¿ne jest, by byæ przygotowanym.~
+@5 = ~Och... nigdy tak na to nie patrzy³am. Masz racjê. Jednym z powodów, dla których nie mog³am pozwoliæ, by <CHARNAME> szed³ przeciw Caelar beze mnie, by³o w³aœnie to, ¿e to CAELAR i jej krucjata, z któr¹ on siê mierzy... Tak... chyba chcia³am byæ tego czêœci¹.~ ~Och... nigdy tak na to nie patrzy³am. Masz racjê. Jednym z powodów, dla których nie mog³am pozwoliæ, by <CHARNAME> sz³a przeciw Caelar beze mnie, by³o w³aœnie to, ¿e to CAELAR i jej krucjata, z któr¹ ona siê mierzy... Tak... chyba chcia³am byæ tego czêœci¹.~
+@6 = ~Brage, uwa¿asz, ¿e nie jestem gotowa, ¿eby skopaæ ty³ki krzy¿owcom? Po prostu boisz siê, ¿e zrobiê po drodze coœ g³upiego?~
+@7 = ~Nie, Imoen. Ani jedno, ani drugie. Chcia³em tylko podkreœliæ, ¿e nauka u ksiê¿nej Jannath mog³a byæ szans¹, która ju¿ siê nie powtórzy. I s¹dzê... s¹dzê, ¿e bardzo byœ na niej skorzysta³a.~
+@8 = ~Bo jestem zbyt impulsywna i zbyt skora do zabawy, by obchodziæ siê z magi¹ bez tego, tak? Tak, rozumiem. To nie pierwszy raz, gdy to s³yszê.~
+@9 = ~Bo na to zas³ugiwa³aœ, Imoen. Jesteœ m³oda, bystra i masz dobre serce. Myœlê, ¿e wyros³abyœ na znakomit¹ czarodziejkê – gdy miniesz etap prób i b³êdów.~
+@10 = ~„Etap prób i b³êdów”, hm? Martwisz siê, ¿e mog³abym bardziej zaszkodziæ nam ni¿ wrogom... chwila. Teraz rozumiem. Ty siê o mnie martwisz! Brage martwi siê o ma³¹ Imoen!~
+@11 = ~...Tak. W³aœnie tak, Imoen.~
+@12 = ~Czekaj... co?~
+@13 = ~Ogromnie odetchn¹³em, widz¹c, ¿e wróci³aœ do pe³ni si³. I nie chcê znów widzieæ ciê rann¹ – zw³aszcza przez sytuacjê, w której magia okaza³a siê zbyt s³aba, by nas ochroniæ.~
+@14 = ~Oj, to by³o mi³e. Dziêki, „tato”. W takim razie bêdê trzymaæ siê za tob¹ i twoim wielkim mieczem, wiêc nie martw siê o mnie. A jeœli przydarz¹ siê jakieœ próby i b³êdy, dopilnujê, ¿eby dotknê³y naszych wrogów, hehe.~

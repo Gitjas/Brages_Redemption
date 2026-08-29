@@ -1,0 +1,39 @@
+////////////////////////////////////////////////////////////
+// BGQE: OPIEKA NAD DZIEÆMI (BABYSITTING)
+////////////////////////////////////////////////////////////
+
+@0 = ~Witaj, Brage. Tak siê cieszê, widz¹c ciê na wolnoœci! Bardzo mi przykro z powodu Betty i dziewczynek... Jak sobie radzisz?~
+@1 = ~Dziêkujê. Jakoœ... jakoœ sobie radzê. On wci¹¿ nie chce widzieæ siê z dzieæmi?~
+@2 = ~*wzdycha* Tak. Wci¹¿ odmawia.~
+@3 = ~Mo¿emy ci jakoœ pomóc?~
+@4 = ~Och, nie chcia³abym byæ ciê¿arem... to znaczy...~
+@5 = ~Potrzebowa³abym kogoœ, kto przez chwilê zajmie siê dwójk¹ maluchów, gdy pójdê porozmawiaæ z ich ojcem...~
+@6 = ~Twój przyjaciel wspomina³ o m³odej kobiecie na festynie, ale... wydawa³a mi siê zbyt m³oda.~ ~Twoja przyjació³ka wspomina³a o m³odej kobiecie na festynie, ale... wydawa³a mi siê zbyt m³oda.~
+@7 = ~<CHARNAME>, pani Blackwood to moja dobra znajoma. Moglibyœmy poœwiêciæ jej chwilê?~
+@8 = ~W³aœnie sam chcia³em to zaproponowaæ.~ ~W³aœnie sama chcia³am to zaproponowaæ.~
+@9 = ~Nie mamy teraz na to czasu.~
+@10 = ~Nie zrozum mnie Ÿle, ale... nie s¹dzê, by twoi towarzysze chcieli zajmowaæ siê moimi dzieæmi. ¯yczê wam dobrego dnia.~
+@11 = ~Przykro mi, pani Blackwood. Mo¿e znajdziemy czas póŸniej. Dobrego dnia.~
+@13 = ~Do widzenia, pani Blackwood. Do widzenia, Sara, Tom. Wszystkiego dobrego!~
+@14 = ~Dlaczego tak zastraszamy tê biedn¹ kobietê? <CHARNAME>, znam j¹. Ona potrzebuje pomocy, nie wrogoœci!~
+@15 = ~ChodŸ tu, Tom. Ju¿ patrzê... Ach, to tylko woda, zaraz wyschnie.~
+@16 = ~Braaaage... Mama mówi³a, ¿e Tessa nie ¿yje. Ona naprawdê nie ¿yje? A Linda te¿?~
+@17 = ~Tessa... i Linda odesz³y, Sara. To prawda. Bardzo mi przykro...~
+@18 = ~To nie przyjd¹ jutro siê bawiæ?~
+@19 = ~Nie... nie przyjd¹.~
+@20 = ~To strasznie niesprawiedliwe! Linda mówi³a, ¿e da mi swoj¹ lalkê do zabawy. Ja te¿ da³am jej swoj¹!~
+@21 = ~Ja... bardzo mi przykro, Sara. Jestem pewien, ¿e Linda naprawdê tego chcia³a.~
+@22 = ~’ala!~
+@23 = ~Tom, mówiê o LALCE LINDY. Fuj! OdejdŸ! Jesteœ ca³y mokry!~
+@24 = ~Dziêkujê, ¿e zaj¹³eœ siê dzieæmi pani Blackwood.~ ~Dziêkujê, ¿e zajê³aœ siê dzieæmi pani Blackwood.~
+@25 = ~Ca³a przyjemnoœæ po mojej stronie. Wygl¹da³a na kogoœ, kto naprawdê potrzebuje pomocy.~
+@26 = ~Tak, to by³a niez³a przygoda!~
+@27 = ~Nigdy w ¿yciu nie czu³em siê tak bezradny. Dzieci zawsze takie s¹?~ ~Nigdy w ¿yciu nie czu³am siê tak bezradna. Dzieci zawsze takie s¹?~
+@28 = ~Znasz pani¹ Blackwood i jej dzieci?~
+@29 = ~Lepiej mi o tym nie przypominaj.~
+@30 = ~S³ysza³em, ¿e zaj¹³eœ siê dzieæmi pani Blackwood. Dziêkujê, ¿e pomog³eœ tej biednej kobiecie.~ ~S³ysza³em, ¿e zajê³aœ siê dzieæmi pani Blackwood. Dziêkujê, ¿e pomog³aœ tej biednej kobiecie.~
+@31 = ~To prawda.~
+@32 = ~*uœmiecha siê* Dzieci s¹ uroczymi... i jednoczeœnie najbardziej wyczerpuj¹cymi istotami na œwiecie.~
+@33 = ~Betty... moja ¿ona zwykle siê nimi zajmowa³a. Odk¹d odesz³a, wszystko jest trudniejsze.~
+@34 = ~Mo¿esz siê zastanawiaæ, dlaczego matka nie zabiera dzieci do ojca. On... przesta³ wierzyæ, ¿e s¹ jego. Ona przysiêga, ¿e go nie zdradzi³a, lecz on zamkn¹³ przed nimi serce.~
+@35 = ~Dzieci s¹ cudowne. Mam nadziejê... mam nadziejê, ¿e bêd¹ bezpieczne.~

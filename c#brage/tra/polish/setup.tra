@@ -1,0 +1,50 @@
+@9000 = ~Brage's Redemption: Brage jako przylączalny NPC do BG I EE, EET i BGT~
+@9001 = ~Brage's Redemption: Przypisz portret i zestaw dźwięków moda do oryginalnego Brage'a w grze.~
+@9002 = ~Główny komponent moda Brage's Redemption musi być zainstalowany.~
+
+/* new for v6 */
+@9003 = ~Ten mod nie jest kompatybilny z tą grą.~
+@9004 = ~Ten mod musi zostać zainstalowany przed EET_End.~
+
+/* new for v6.2 */
+@9005 = ~Przed instalacja jakichkolwiek modów musisz zainstalować DLC Merger do swojej gry SoD.~
+@9006 = ~Ten komponent ma sens tylko dla BG1.~
+
+/* new for v7 */
+@9007 = ~Wykryto Endless BG1: instalowanie komponentu integracyjnego...~
+@9008 = ~Wykryto BG1 Romantic Encounters "Necromancer's Trouble": instalowanie komponentu integracyjnego...~
+@9009 = ~Wykryto BGQE "Opieka nad dziećmi w Nashkel": instalowanie komponentu integracyjnego...~
+@9010 = ~Wykryto BGQE "Potwór w Nashkel": instalowanie komponentu integracyjnego...~
+@9011 = ~Wykryto BGQE "Schronienie dla Noobera": instalowanie komponentu integracyjnego...~
+@9012 = ~Wykryto BGQE "Upadły paladyn we Wrotach Baldura": instalowanie komponentu integracyjnego...~
+@9013 = ~Wykryto Balduran's Seatower: instalowanie komponentu integracyjnego...~
+@9014 = ~Wykryto Northern Tales of the Sword Coast: instalowanie komponentu integracyjnego...~
+@9015 = ~Wykryto mod Transitions: instalowanie komponentu integracyjnego...~
+@9016 = ~Brage's Redemption: Komponent integracyjny~
+
+/* new for v8 */
+@9017 = ~Wykryto mod The Boareskyr Bridge Scene: instalowanie komponentu integracyjnego...~
+@9018 = ~Wykryto mod Thalantyr Item Upgrade: instalowanie komponentu integracyjnego...~
+@9019 = ~Wykryto Ascalon's Questpack "Snakes of Abathor": instalowanie komponentu integracyjnego...~
+@9020 = ~Wykryto Finch NPC: instalowanie komponentu integracyjnego...~
+@9021 = ~Wykryto BGQE "Zwłoki w szczytnym celu": instalowanie komponentu integracyjnego...~
+@9022 = ~Wykryto BGQE "Dodatki do Domu Pani oraz Świątyni Suczej Królowej": instalowanie komponentu integracyjnego...~
+@9023 = ~Wykryto Ajantis SoD: instalowanie komponentu integracyjnego...~
+@9024 = ~Wykryto komponent Imoen 4 Ever SoD "Dodaje Imoen dialogi w rozdziałach 8-12": instalowanie komponentu integracyjnego...~
+@9025 = ~Wykryto BG1 NPC Project "Flirty, zadania i wtrącenia": instalowanie komponentu integracyjnego...~
+@9026 = ~Wykryto BG1 Unfinished Business "Tajemnicza fiolka": instalowanie komponentu integracyjnego...~
+@9027 = ~Wykryto BG1 Romantic Encounters "The Honest Lies of Two Riversides": instalowanie komponentu integracyjnego...~
+@9028 = ~Wykryto Ascalon's Questpack "Uczta dla gnolli": instalowanie komponentu integracyjnego...~
+
+/* new for v9 */
+@9029 = ~Brage's Redemption: Daj Brage'owi unikalny miecz oburęczny +1~
+
+/* new for v9.1 */
+@9030 = ~Wykryto Shades of the Sword Coast: instalowanie komponentu integracyjnego...~
+
+/* new for v10.0 */
+@9031 = ~Zadanie "Miecz Brage'a" z BGQE musi być zainstalowane.~
+@9032 = ~Instalowanie komponentu integracyjnego do BG II (tylko po angielsku!)...~
+@9033 = ~Wykryto Sir Ajantis for BG II: instalowanie komponentu integracyjnego (tylko po angielsku!)...~
+@9034 = ~Instalowanie komponentu integracyjnego do BG I...~
+@9035 = ~Instalowanie komponentu integracyjnego do SoD...~

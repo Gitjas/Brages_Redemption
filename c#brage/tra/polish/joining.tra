@@ -1,0 +1,56 @@
+////////////////////////////////////////////////////////////
+// JOINING.TRA - PRZY£¥CZANIE DO DRU¯YNY (POPRAWIONE)
+////////////////////////////////////////////////////////////
+
+@0 = ~Brage, <CHARNAME> tu jest. Chcia³eœ o coœ zapytaæ?~
+@1 = ~Ja... có¿, nie chcia³em ci zawracaæ g³owy. To by³ tylko mglisty pomys³ i...~
+@2 = ~Brage?...~
+@3 = ~No tak, rzeczywiœcie... <CHARNAME>... By³bym wdziêczny, gdybyœ zechcia³ ze mn¹ porozmawiaæ, <CHARNAME>.~ ~No tak, rzeczywiœcie... <CHARNAME>... By³bym wdziêczna, gdybyœ zechcia³a ze mn¹ porozmawiaæ, <CHARNAME>.~
+@4 = ~*uœmiecha siê* Widzisz, to nie by³o takie trudne, prawda? <CHARNAME>, proszê, wys³uchaj Brage'a. Ma do ciebie pewn¹ proœbê.~
+@5 = ~Dziêkujê, ¿e poœwiêci³eœ mi chwilê. Ocali³eœ mnie i jestem ci za to wdziêczny. Nie mam jednak niczego, co móg³bym ofiarowaæ ci jako nagrodê – wszystko, co posiada³em, przekaza³em rodzinom, które skrzywdzi³em... Pragnê jednak w jakiœ sposób okazaæ ci moj¹ wdziêcznoœæ.~ ~Dziêkujê, ¿e poœwiêci³aœ mi chwilê. Ocali³aœ mnie i jestem ci za to wdziêczny. Nie mam jednak niczego, co móg³bym ofiarowaæ ci jako nagrodê – wszystko, co posiada³em, przekaza³em rodzinom, które skrzywdzi³em... Pragnê jednak w jakiœ sposób okazaæ ci moj¹ wdziêcznoœæ.~
+@6 = ~Przynios³eœ mi mój miecz i pomog³eœ mi poj¹æ, ¿e muszê ruszyæ w œwiat, by czyniæ za jego pomoc¹ dobro, pomagaj¹c innym i chroni¹c ich. Jeœli czegoœ siê nauczy³em, to tego, ¿e nie powinienem walczyæ sam... I ¿e nie mnie przypada ju¿ rola dowódcy.~ ~Przynios³aœ mi mój miecz i pomog³aœ mi poj¹æ, ¿e muszê ruszyæ w œwiat, by czyniæ za jego pomoc¹ dobro, pomagaj¹c innym i chroni¹c ich. Jeœli czegoœ siê nauczy³em, to tego, ¿e nie powinienem walczyæ sam... I ¿e nie mnie przypada ju¿ rola dowódcy.~
+@7 = ~Dosz³y mnie s³uchy, ¿e szukasz Ÿród³a z³a, które nêka te krainy w tych niespokojnych czasach. Mo¿e... czy móg³bym wesprzeæ twoj¹ sprawê? Mój miecz nale¿a³by do ciebie. To wszystko, co mogê zaoferowaæ, lecz wci¹¿ jestem sprawnym wojownikiem.~
+@8 = ~Mam tylko jedn¹ proœbê – musimy oczyœciæ kopalnie ze z³a. Zróbmy to dla dobra miasta, ale tak¿e dlatego, ¿e wydaje siê to byæ powi¹zane z pojawieniem siê tego przeklêtego miecza.~
+@9 = ~Brzmi œwietnie. Ruszajmy wiêc.~
+@10 = ~W tej chwili ciê nie potrzebujê.~
+@11 = ~To... wspaniale! Przyjmij podziêkowania od kogoœ, kto straci³ ju¿ wszystko. Postaram siê przys³u¿yæ naszej sprawie... wykonam ka¿dy twój rozkaz. Pozwól, ¿e zabiorê tylko kilka rzeczy. Spotkamy siê na zewn¹trz.~
+@12 = ~Kap³anie Nalin, z ca³ego serca dziêkujê za mi³osierdzie, jakie mi okaza³eœ. Nigdy o nim nie zapomnê.~
+@13 = ~Mam nadziejê, ¿e odnajdziesz pokój równie szybko, co wolnoœæ, Brage. Helm z tob¹. Pamiêtaj, ¿e zawsze jesteœ tu mile widziany.~
+@14 = ~Oczywiœcie, to by³a tylko p³onna nadzieja. Wygl¹da na to, ¿e przeznaczenie nie odpuœci mi tak ³atwo. Zreszt¹ nie zas³ugujê na nic innego. Zostanê tutaj, pokutuj¹c za grzechy, dopóki nie zbiorê siê na odwagê, by ruszyæ przed siebie na w³asn¹ rêkê. ¯egnaj.~
+@15 = ~<CHARNAME>! Czujê, jak wracaj¹ mi si³y. Daj mi znaæ, jeœli mogê coœ dla ciebie zrobiæ, .~
+@16 = ~Potrzebujê twojego miecza, Brage. Przy³¹cz siê do mnie.~
+@17 = ~¯egnaj.~
+@18 = ~Oto jestem, gotów do drogi... na tyle, na ile zdo³a³em siê przygotowaæ. Dziêkujê za tê szansê.~
+@19 = ~Chcesz, bym na ciebie poczeka³?~
+@20 = ~Zaczekaj tutaj. Wrócê po ciebie.~
+@21 = ~Musimy siê rozstaæ, przynajmniej na razie.~
+@22 = ~Zmieni³em zdanie. Proszê, chodŸ ze mn¹.~ ~Zmieni³am zdanie. Proszê, chodŸ ze mn¹.~
+@23 = ~Jak sobie ¿yczysz. Bêdê tutaj.~
+@24 = ~Rozumiem. Wrócê do Nashkel. Znajdziesz mnie w œwi¹tyni Helma.~
+@25 = ~Z przyjemnoœci¹.~
+@26 = ~Witaj. Chcesz, byœmy znów po³¹czyli si³y?~
+@27 = ~Tak, proszê, chodŸ ze mn¹.~
+@28 = ~Nie, jeszcze nie teraz.~
+@29 = ~Dziêki tobie Brage ma nad czym rozmyœlaæ. Jestem pewien, ¿e wkrótce znów zechce z tob¹ pomówiæ, lecz teraz daj mu chwilê spokoju, by móg³ zebraæ myœli i odzyskaæ równowagê.~
+
+/* SoD */
+@30 = ~Proszê, wróæ do obozu.~
+@31 = ~Jak sobie ¿yczysz. Spotkamy siê w obozie.~
+@32 = ~Jak sobie ¿yczysz. Bêdê czeka³ przed Pa³acem.~
+@33 = ~<CHARNAME>!~
+@34 = ~Mia³bym kilka pytañ do Halbazzera Drina, lecz w tym chaosie i zamieszaniu nie ma mowy, bym zdo³a³ go o cokolwiek spytaæ!~
+@35 = ~Nazywaj¹ ciê bohaterem Wrót Baldura, kr¹¿¹ te¿ plotki o twoim udziale w koalicji przeciw krucjacie. Przyda³oby ci siê wsparcie jeszcze jednego zbrojnego ramienia?~ ~Nazywaj¹ ciê bohaterk¹ Wrót Baldura, kr¹¿¹ te¿ plotki o twoim udziale w koalicji przeciw krucjacie. Przyda³oby ci siê wsparcie jeszcze jednego zbrojnego ramienia?~
+@36 = ~Wola³bym pomóc tym biednym ludziom, walcz¹c z krucjat¹, zamiast marnowaæ tu czas. Obawiam siê zreszt¹, ¿e nie posunê œledztwa naprzód, dopóki w mieœcie nie zapanuje spokój.~
+@37 = ~B¹dŸ w gotowoœci. Wrócê po ciebie.~
+@38 = ~Dochodzenie w sprawie przeklêtego miecza sprowadzi³o mnie z powrotem do Wrót Baldura. I pomyœleæ, w jakim zamêcie zasta³em to miasto!~
+@39 = ~Œledztwo w sprawie miecza zaprowadzi³o mnie a¿ do Waterdeep, a potem z powrotem tutaj, ale krucjata Caelar sprawi³a, ¿e na razie tu zostanê.~
+@40 = ~Jak sobie ¿yczysz. Bêdê czekaæ.~
+@41 = ~Bêdê ciê os³aniaæ.~
+
+/* BG2 */
+@42 = ~Rozumiem. Znajdziesz mnie w Dzielnicy Œwi¹tynnej w Athkatli. Wrócê do tamtejszej œwi¹tyni Helma.~
+@43 = ~Dziêkujê. Bêdê tam, gdzie mnie oczekujesz.~
+@44 = ~Dokoñczê ratowanie tej zaginionej dziewczynki, skoro teraz mnie nie potrzebujesz. Zgadzasz siê?~
+@45 = ~Nie, po prostu tu zaczekaj. Wrócê za chwilê i wspólnie dokoñczymy poszukiwania.~
+@46 = ~Brzmi œwietnie.~
+@47 = ~Zgoda, ale chcê, byœ wróci³ do obozu – tam ciê znajdê.~
